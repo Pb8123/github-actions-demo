@@ -5,4 +5,4 @@ The code base contains following files:
 - Dockerfile
 - Terraform files
 - Kubernetes yaml files
-- Jenkinsfile
+- Githuactions workflows
