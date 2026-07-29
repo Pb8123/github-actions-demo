@@ -31,7 +31,7 @@ jobs:
           mvn org.sonarsource.scanner.maven:sonar-maven-plugin:sonar \
             -Dsonar.projectKey=jsachdev07_github-actions-demo \
             -Dsonar.organization=jsachdev07 \
-            -Dsonar.projectName="github-actions-demo" \
+            -Dsonar.projectName=github-actions-demo \
             -Dsonar.token=$SONAR_TOKEN
 
       - name: Upload WAR artifact
