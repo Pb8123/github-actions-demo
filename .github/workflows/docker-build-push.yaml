@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      IMAGE_NAME: jsachdev07/abc_tech
+      IMAGE_NAME: praveenrat8/abc_tech
       IMAGE_TAG: ${{ github.run_number }}
 
     steps:
