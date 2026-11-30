@@ -95,6 +95,6 @@ resource "aws_eks_node_group" "node_group" {
   instance_types = [var.node_instance_type]
 
   remote_access {
-    ec2_ssh_key - var.node_key
+    ec2_ssh_key = var.node_key
 }
 
