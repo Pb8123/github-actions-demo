@@ -15,7 +15,7 @@ jobs:
 
     env:
       AWS_REGION: ap-south-1
-      NODE_KEY: ap-linux-kp
+      NODE_KEY: praveen ubuntu
 
     steps:
       - name: Checkout code
