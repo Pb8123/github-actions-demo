@@ -23,7 +23,7 @@ jobs:
     env:
       AWS_REGION: ap-south-1
       CLUSTER_NAME: demo-cluster
-      IMAGE_NAME: jsachdev07/abc_tech
+      IMAGE_NAME: praveenrat8/abc_tech
       # Use the run_number of the Docker workflow so the tag matches
       IMAGE_TAG: ${{ github.event.workflow_run.run_number }}
 
