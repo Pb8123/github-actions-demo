@@ -91,11 +91,12 @@ resource "aws_eks_node_group" "node_group" {
     min_size     = var.min_size
     max_size     = var.max_size
   }
-}
 
-  instance_type = [var.node_instance_type]
+  instance_types = [var.node_instance_type]
 
   remote_access {
     ec2_ssh_key = var.node_key
   }
+
+}
 
